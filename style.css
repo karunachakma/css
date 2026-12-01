@@ -1,0 +1,277 @@
+/* Complete CSS Report Stylesheet - Karuna Chakma */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  max-width: 860px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.demo-block {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 20px;
+}
+
+.demo-block > h2 {
+  margin-top: 0;
+  font-size: 16px;
+  color: #1e3a8a;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 6px;
+}
+
+/* --- 1. Element, Class, and ID Selectors --- */
+p {
+  font-family: Arial, sans-serif;
+  color: #333333;
+  font-size: 14px;
+}
+.highlight {
+  background-color: #fefcbf;
+  border-left: 4px solid #d69e2e;
+  padding: 6px 10px;
+  font-weight: bold;
+}
+#main-title {
+  color: #1a365d;
+  border-bottom: 2px solid #2b6cb0;
+  padding-bottom: 4px;
+}
+
+/* --- 2. Colors, Backgrounds, and Gradients --- */
+.banner {
+  background: linear-gradient(135deg, #1e3a8a, #0d9488);
+  color: #ffffff;
+  padding: 16px;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+.badge {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #f0fdfa;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+/* --- 3. Typography and Text Styling --- */
+.post {
+  font-family: Georgia, serif;
+  max-width: 420px;
+}
+.post-title {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+.post-body {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #475569;
+  text-align: justify;
+}
+
+/* --- 4. The CSS Box Model --- */
+.card {
+  box-sizing: border-box;
+  width: 340px;
+  padding: 20px;
+  border: 3px solid #2563eb;
+  margin: 15px;
+  background-color: #eff6ff;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* --- 5. Display Property --- */
+.block-bar {
+  display: block;
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  font-family: Arial, sans-serif;
+}
+.pill {
+  display: inline-block;
+  width: 95px;
+  text-align: center;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #38bdf8;
+  padding: 6px 0;
+  margin-right: 6px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+/* --- 6. CSS Positioning --- */
+.product-box {
+  position: relative;
+  width: 300px;
+  padding: 16px;
+  margin-top: 12px;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+.sale-tag {
+  position: absolute;
+  top: -10px;
+  right: 12px;
+  background-color: #dc2626;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+/* --- 7. CSS Flexbox Layout --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 12px 18px;
+  font-family: Arial, sans-serif;
+}
+.logo {
+  font-weight: bold;
+  font-size: 16px;
+  color: #38bdf8;
+}
+.nav-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+  margin-left: 16px;
+  font-size: 14px;
+}
+
+/* --- 8. CSS Grid Layout --- */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  font-family: Arial, sans-serif;
+}
+.tile {
+  background-color: #ecfdf5;
+  border: 1px solid #10b981;
+  color: #065f46;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 13px;
+  text-align: center;
+}
+.wide {
+  grid-column: span 3;
+  background-color: #065f46;
+  color: #ffffff;
+}
+
+/* --- 9. Responsive Design and Media Queries --- */
+.responsive-wrap {
+  display: flex;
+  gap: 12px;
+  font-family: Arial, sans-serif;
+}
+.panel {
+  flex: 1;
+  padding: 14px;
+  background-color: #f3e8ff;
+  border: 1px solid #9333ea;
+  border-radius: 6px;
+  font-size: 14px;
+}
+@media (max-width: 600px) {
+  .responsive-wrap {
+    flex-direction: column;
+  }
+}
+
+/* --- 10. Pseudo-Classes and Pseudo-Elements --- */
+.task-list {
+  list-style: none;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+.task-list li:nth-child(odd) {
+  background-color: #f1f5f9;
+}
+.task-list li::before {
+  content: "✓ ";
+  color: #16a34a;
+  font-weight: bold;
+}
+.action-btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.action-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* --- 11. CSS Transitions and Keyframe Animations --- */
+.status-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.status-box:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.pulse-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #16a34a;
+  animation: pulse 1.5s infinite;
+}
+
+/* --- 12. HTML Form and Table Styling --- */
+.grade-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+.grade-table th {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  text-align: left;
+  padding: 8px 12px;
+}
+.grade-table td {
+  border-bottom: 1px solid #cbd5e1;
+  padding: 8px 12px;
+}
+.grade-table tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
